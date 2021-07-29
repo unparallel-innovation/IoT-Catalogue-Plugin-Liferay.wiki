@@ -23,3 +23,8 @@ https://liferay.dev/project/-/asset_publisher/TyF2HQPLV1b5/content/ide-installat
 ![Clone Git Repository](images/image4.png)
 ![Clone Git Repository](images/image5.png)
 ![Clone Git Repository](images/image6.png)
+
+* Import as a "Liferay Workspace Project", select File -> Import -> Liferay -> Liferay Workspace Project
+
+![Import as a "Liferay Workspace Project"](images/image7.png)
+![Import as a "Liferay Workspace Project"](images/image8.png)
