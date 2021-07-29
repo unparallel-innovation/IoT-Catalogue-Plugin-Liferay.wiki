@@ -58,7 +58,7 @@ Learn how to import into a eclipse workspace the IoT Catalogue Plugin and how to
 
 * Open the browser and go running instance (usually http://127.0.0.1:8080)
 * Configure the instance and login with a Admin user
-* Open the side menu and select Conent & Data -> IoT Catalogue Elements List
+* Open the side menu and select Content & Data -> IoT Catalogue Elements List
 * You should be able to see the plugin Admin Portlet
 
 ![Plugin admin portlet](images/image16_2.png)
