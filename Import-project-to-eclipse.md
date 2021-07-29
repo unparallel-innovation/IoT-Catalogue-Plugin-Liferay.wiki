@@ -15,3 +15,4 @@ https://liferay.dev/project/-/asset_publisher/TyF2HQPLV1b5/content/ide-installat
 
 /Users/antoniogoncalves/Documents/liferay/tuturiais/Import project to eclipse/Screenshot 2021-07-29 at 18.11.24.png
 
+![](images/image1.png)
