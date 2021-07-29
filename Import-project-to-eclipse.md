@@ -13,7 +13,6 @@ https://liferay.dev/project/-/asset_publisher/TyF2HQPLV1b5/content/ide-installat
 
 * Open the Git Repositories view by going Window -> Show View -> Other -> Git -> Git Repositories
 
-/Users/antoniogoncalves/Documents/liferay/tuturiais/Import project to eclipse/Screenshot 2021-07-29 at 18.11.24.png
 
 ![Select Git Repositories view](images/image1.png)
 ![Select Git Repositories view](images/image2.png)
