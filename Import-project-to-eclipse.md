@@ -1,4 +1,4 @@
-This guides 
+Learn how to import into a eclipse workspace the IoT Catalogue Plugin and how to run a development version of a Liferay server which uses the plugin
 
 ## Requirements
 
