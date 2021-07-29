@@ -44,5 +44,12 @@ https://liferay.dev/project/-/asset_publisher/TyF2HQPLV1b5/content/ide-installat
 ![Add Liferay Server](images/image11.png)
 
 * Click on browser and choose the liferay ce portal bundle folder
-
+* Click on start button to start the server, wait until the server is started
 ![Add Liferay Server](images/image12.png)
+![Add Liferay Server](images/image13.png)
+
+* Drag "iot-catalogue-elements-api" and "iot-catalogue-elements-service" to the server instance
+![Drag modules](images/image14.png)
+
+* Drag "iot-catalogue-elements-list" to the server instance
+![Drag modules](images/image15.png)
