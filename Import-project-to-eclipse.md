@@ -5,6 +5,7 @@ Learn how to import into a eclipse workspace the IoT Catalogue Plugin and how to
 * Eclipse IDE for Java Developers (tested on version: 2021-03 (4.19.0))
 * OracleJDK11
 * Liferay IDE for Eclipse
+* Liferay CE Portal version 7.3.x (tested on 7.3.6 ga7)
 
 https://liferay.dev/project/-/asset_publisher/TyF2HQPLV1b5/content/ide-installation-instructions?_ga=2.120589000.1142683980.1627553997-849403198.1621957712
 
@@ -13,5 +14,42 @@ https://liferay.dev/project/-/asset_publisher/TyF2HQPLV1b5/content/ide-installat
 
 * Open the Git Repositories view by going Window -> Show View -> Other -> Git -> Git Repositories
 
-/Users/antoniogoncalves/Documents/liferay/tuturiais/Import project to eclipse/Screenshot 2021-07-29 at 18.11.24.png
 
+![Select Git Repositories view](images/image1.png)
+![Select Git Repositories view](images/image2.png)
+
+* Select option "Clone a Git Repository", and enter the URI "https://github.com/unparallel-innovation/iot-catalogue-plugin-liferay"
+* Select Next -> Next and then choose the directory where the repository will be cloned, it could be inside the workspace directory
+
+![Clone Git Repository](images/image4.png)
+![Clone Git Repository](images/image5.png)
+![Clone Git Repository](images/image6.png)
+
+### Import cloned project into workspace
+
+* Import as a "Liferay Workspace Project", select File -> Import -> Liferay -> Liferay Workspace Project
+
+![Import as a "Liferay Workspace Project"](images/image7.png)
+![Import as a "Liferay Workspace Project"](images/image8.png)
+
+* Select the folder containing the repository, select Finish and then open perspective to open Liferay Workspace perspective
+
+![Import as a "Liferay Workspace Project"](images/image9.png)
+![Import as a "Liferay Workspace Project"](images/image10.png)
+
+### Run a liferay server instance using the plugin
+
+* Right click on Servers Tab (bottom left) and select New -> Server
+
+![Add Liferay Server](images/image11.png)
+
+* Click on browser and choose the liferay ce portal bundle folder
+* Click on start button to start the server, wait until the server is started
+![Add Liferay Server](images/image12.png)
+![Add Liferay Server](images/image13.png)
+
+* Drag "iot-catalogue-elements-api" and "iot-catalogue-elements-service" to the server instance
+![Drag modules](images/image14.png)
+
+* Drag "iot-catalogue-elements-list" to the server instance
+![Drag modules](images/image15.png)
