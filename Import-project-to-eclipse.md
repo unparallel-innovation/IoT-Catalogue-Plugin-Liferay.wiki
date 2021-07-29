@@ -53,3 +53,12 @@ https://liferay.dev/project/-/asset_publisher/TyF2HQPLV1b5/content/ide-installat
 
 * Drag "iot-catalogue-elements-list" to the server instance
 ![Drag modules](images/image15_2.png)
+
+### Check if the plugin is installed
+
+* Open the browser and go running instance (usually http://127.0.0.1:8080)
+* Configure the instance and login with a Admin user
+* Open the side menu and select Conent & Data -> IoT Catalogue Elements List
+* You should be able to see the plugin Admin Portlet
+
+![Plugin admin portlet](images/image16_2.png)
