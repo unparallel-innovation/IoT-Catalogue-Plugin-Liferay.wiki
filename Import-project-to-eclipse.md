@@ -28,3 +28,8 @@ https://liferay.dev/project/-/asset_publisher/TyF2HQPLV1b5/content/ide-installat
 
 ![Import as a "Liferay Workspace Project"](images/image7.png)
 ![Import as a "Liferay Workspace Project"](images/image8.png)
+
+* Select the folder containing the repository, select Finish and then open perspective to open Liferay Workspace perspective
+
+![Import as a "Liferay Workspace Project"](images/image9.png)
+![Import as a "Liferay Workspace Project"](images/image10.png)
