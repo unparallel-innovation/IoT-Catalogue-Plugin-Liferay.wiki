@@ -53,3 +53,4 @@ https://liferay.dev/project/-/asset_publisher/TyF2HQPLV1b5/content/ide-installat
 
 * Drag "iot-catalogue-elements-list" to the server instance
 ![Drag modules](images/image15.png)
+![Drag modules](images/image15.png)
