@@ -16,3 +16,10 @@ https://liferay.dev/project/-/asset_publisher/TyF2HQPLV1b5/content/ide-installat
 
 ![Select Git Repositories view](images/image1.png)
 ![Select Git Repositories view](images/image2.png)
+
+* Select option "Clone a Git Repository", and enter the URI "https://github.com/unparallel-innovation/iot-catalogue-plugin-liferay"
+* Select Next -> Next and then choose the directory where the repository will be cloned, it could be inside the workspace directory
+
+![Clone Git Repository](images/image4.png)
+![Clone Git Repository](images/image5.png)
+![Clone Git Repository](images/image6.png)
