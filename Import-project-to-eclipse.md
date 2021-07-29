@@ -4,10 +4,10 @@ Learn how to import into a eclipse workspace the IoT Catalogue Plugin and how to
 
 * Eclipse IDE for Java Developers (tested on version: 2021-03 (4.19.0))
 * OracleJDK11
-* Liferay IDE for Eclipse
+* [Liferay IDE for Eclipse](https://liferay.dev/project/-/asset_publisher/TyF2HQPLV1b5/content/ide-installation-instructions?_ga=2.120589000.1142683980.1627553997-849403198.1621957712)
 * Liferay CE Portal version 7.3.x (tested on 7.3.6 ga7)
 
-https://liferay.dev/project/-/asset_publisher/TyF2HQPLV1b5/content/ide-installation-instructions?_ga=2.120589000.1142683980.1627553997-849403198.1621957712
+
 
 
 ### Clone the plugin from the GitHub repository
