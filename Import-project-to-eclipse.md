@@ -49,7 +49,7 @@ https://liferay.dev/project/-/asset_publisher/TyF2HQPLV1b5/content/ide-installat
 ![Add Liferay Server](images/image13.png)
 
 * Drag "iot-catalogue-elements-api" and "iot-catalogue-elements-service" to the server instance
-![Drag modules](images/image14.png)
+![Drag modules](images/image14_2.png)
 
 * Drag "iot-catalogue-elements-list" to the server instance
-![Drag modules](images/image15.png)
+![Drag modules](images/image15_2.png)
