@@ -1,4 +1,5 @@
 * [[Import project to eclipse]]
 * [[IoT Catalogue plugin usage guide]]
   * [[Create listing pages]]
-  * [[Create listing pages]](Create page to list the IoT Catalogue components#create-page-to-list-the-iot-catalogue-components)
+  * [Reverting to stock firmware](Flashing#reverting-to-stock-firmware)
+  * [dfgsdfgsfdgsdfg](Create listing pages#create-page-to-list-the-iot-catalogue-components)
