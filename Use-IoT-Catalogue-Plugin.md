@@ -181,3 +181,11 @@ Now that have successfully configured the liferay pages to use the plugin, you m
 ![Add subscription](images/use_iot_catalogue_plugin/image54.png)
 ![Add subscription](images/use_iot_catalogue_plugin/image46.png)
 ![Add subscription](images/use_iot_catalogue_plugin/image47.png)
+
+* Set subscription data
+* Enter the token you obtained
+* For component page path and validation page path, enter the relative path to the process redirect pages you created on the previous step
+* Select the user which "owns" the data on the liferay instance
+* Select the site where the data should be available
+
+![Add subscription](images/use_iot_catalogue_plugin/image48.png)
