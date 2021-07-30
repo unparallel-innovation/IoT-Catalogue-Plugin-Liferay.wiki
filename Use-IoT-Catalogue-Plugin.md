@@ -20,4 +20,4 @@ You must be logged in with an Administrator user
 * On the right area go to Widgets -> Content Managemet and drag "IoT Component List Header" to the middle area
 
 ![Add fragment](images/use_iot_catalogue_plugin/image5.png)
-![Add page fragment(images/use_iot_catalogue_plugin/image6.png)
+![Add page fragment](images/use_iot_catalogue_plugin/image6.png)
