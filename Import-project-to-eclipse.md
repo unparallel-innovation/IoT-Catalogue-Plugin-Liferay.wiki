@@ -1,6 +1,6 @@
 Learn how to import into a eclipse workspace the IoT Catalogue Plugin and how to run a development version of a Liferay server which uses the plugin
 
-## Requirements
+# Requirements
 
 * Eclipse IDE for Java Developers (tested on version: 2021-03 (4.19.0))
 * OracleJDK11
@@ -8,9 +8,9 @@ Learn how to import into a eclipse workspace the IoT Catalogue Plugin and how to
 * Liferay CE Portal version 7.3.x (tested on 7.3.6 ga7)
 
 
+#Steps
 
-
-### Clone the plugin from the GitHub repository
+## Clone the plugin from the GitHub repository
 
 * Open the Git Repositories view by going Window -> Show View -> Other -> Git -> Git Repositories
 
@@ -25,7 +25,7 @@ Learn how to import into a eclipse workspace the IoT Catalogue Plugin and how to
 ![Clone Git Repository](images/import_project_from_eclipse/image5.png)
 ![Clone Git Repository](images/import_project_from_eclipse/image6.png)
 
-### Import cloned project into workspace
+## Import cloned project into workspace
 
 * Import as a "Liferay Workspace Project", select File -> Import -> Liferay -> Liferay Workspace Project
 
@@ -37,7 +37,7 @@ Learn how to import into a eclipse workspace the IoT Catalogue Plugin and how to
 ![Import as a "Liferay Workspace Project"](images/import_project_from_eclipse/image9.png)
 ![Import as a "Liferay Workspace Project"](images/import_project_from_eclipse/image10.png)
 
-### Run a liferay server instance using the plugin
+## Run a liferay server instance using the plugin
 
 * Right click on Servers Tab (bottom left) and select New -> Server
 
@@ -54,7 +54,7 @@ Learn how to import into a eclipse workspace the IoT Catalogue Plugin and how to
 * Drag "iot-catalogue-elements-list" to the server instance
 ![Drag modules](images/import_project_from_eclipse/image15.png)
 
-### Check if the plugin is installed
+## Check if the plugin is installed
 
 * Open the browser and go running instance (usually http://127.0.0.1:8080)
 * Configure the instance and login with a Admin user
