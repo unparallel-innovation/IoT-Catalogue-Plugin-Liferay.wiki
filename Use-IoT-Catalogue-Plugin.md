@@ -35,3 +35,19 @@ You must be logged in with an Administrator user
 * Open asset publisher configuration by moving the mouse over the asset publisher, selecting the 3 dots menu (top right) and then Configuration
 
 ![Configure asset publisher](images/use_iot_catalogue_plugin/image10.png)
+
+* Go to Asset Selection -> Source and select "IoT Catalogue Component"
+
+![Configure asset publisher](images/use_iot_catalogue_plugin/image11.png)
+
+* Go to Display Settings and enable pagination by going to Pagination Type and selecting "Regular"
+* You can select also a different template by going to the Display Template option
+* On the bottom right select save then close
+
+![Configure asset publisher](images/use_iot_catalogue_plugin/image12.png)
+
+* Publish the page by clicking on the top right "Publish" button
+
+![Publish component page](images/use_iot_catalogue_plugin/image13.png)
+
+* The component page is now published and available
