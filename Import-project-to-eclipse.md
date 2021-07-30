@@ -15,7 +15,7 @@ Learn how to import into a eclipse workspace the IoT Catalogue Plugin and how to
 * Open the Git Repositories view by going Window -> Show View -> Other -> Git -> Git Repositories
 
 
-![Select Git Repositories view](images/image1.png)
+![Select Git Repositories view](images/import_project_from_eclipse/image1.png)
 ![Select Git Repositories view](images/image2.png)
 
 * Select option "Clone a Git Repository", and enter the URI "https://github.com/unparallel-innovation/iot-catalogue-plugin-liferay"
