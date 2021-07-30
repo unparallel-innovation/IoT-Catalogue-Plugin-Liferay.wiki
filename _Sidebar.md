@@ -4,4 +4,5 @@
     * [Create page to list the IoT Catalogue components](Create-listing-pages#create-page-to-list-the-iot-catalogue-components)
     * [Create page to list the IoT Catalogue validations](Create-listing-pages#create-page-to-list-the-iot-catalogue-validations)
   * [[Create pages to process redirect from IoT Catalogue]]
-    * [Create page to process redirect for IoT Catalogue Component](Create-pages-to-process-redirect-from-IoT-Catalogue#create-page-to-process-redirect-for-iot-catalogue-component)
+    * [Redirect to Component page](Create-pages-to-process-redirect-from-IoT-Catalogue#create-page-to-process-redirect-for-iot-catalogue-component)
+    * [Redirect to Validation page](Create-pages-to-process-redirect-from-IoT-Catalogue#create-page-to-process-redirect-for-iot-catalogue-validation)
