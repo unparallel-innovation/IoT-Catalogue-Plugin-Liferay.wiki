@@ -52,17 +52,17 @@ You must be logged in with an Administrator user
 
 * The component page is now published and available
 
-## Create page to list the IoT Catalogue components
+## Create page to list the IoT Catalogue validations
 
 * Move the mouse over the navigation menu
 * And select + -> Add Page
 
-![Add page](images/use_iot_catalogue_plugin/image2.png)
+![Add page](images/use_iot_catalogue_plugin/image15.png)
 
 * Select Blank, enter the name of the page and click on Add
 
 ![Add page](images/use_iot_catalogue_plugin/image3.png)
-![Add page](images/use_iot_catalogue_plugin/image4.png)
+![Add page](images/use_iot_catalogue_plugin/image16.png)
 
 * On the right area go to Widgets -> Content Managemet and drag "IoT Component List Header" to the middle area
 
