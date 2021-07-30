@@ -98,3 +98,9 @@ You must be logged in with an Administrator user
 ![Publish validation page](images/use_iot_catalogue_plugin/image25.png)
 
 * The validation page is now published and available
+
+# Create page to process redirect from IoT Catalogue
+
+Since this plugin is embedding the IoT Catalogue page on a liferay instance and we want IoT Catalogue page cards to redirect to our liferay page we must create a page to process the redirect from IoT Catalogue.
+
+## Create page to process redirect for IoT Catalogue Component
