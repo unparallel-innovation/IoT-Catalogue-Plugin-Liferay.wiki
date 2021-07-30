@@ -21,3 +21,7 @@ You must be logged in with an Administrator user
 
 ![Add fragment](images/use_iot_catalogue_plugin/image5.png)
 ![Add page fragment](images/use_iot_catalogue_plugin/image6.png)
+
+* On the right area go to Fragments -> Container and drag "Container" to the middle area
+
+![Add page fragment](images/use_iot_catalogue_plugin/image7.png)
