@@ -12,4 +12,9 @@ You must be logged in with an Administrator user
 
 ![Add page](images/use_iot_catalogue_plugin/image2.png)
 
+* Select Blank, enter the name of the page and click on Add
+
+![Add page](images/use_iot_catalogue_plugin/image3.png)
+![Add page](images/use_iot_catalogue_plugin/image4.png)
+
 
