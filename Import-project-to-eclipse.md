@@ -8,7 +8,7 @@ Learn how to import into a eclipse workspace the IoT Catalogue Plugin and how to
 * Liferay CE Portal version 7.3.x (tested on 7.3.6 ga7)
 
 
-#Steps
+# Steps
 
 ## Clone the plugin from the GitHub repository
 
