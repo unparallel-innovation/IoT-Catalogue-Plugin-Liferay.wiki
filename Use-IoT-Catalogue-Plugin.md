@@ -170,3 +170,14 @@ Since this plugin is embedding the IoT Catalogue page on a liferay instance and 
 * Publish the page by clicking on the top right "Publish" button
 
 ![Publish the page](images/use_iot_catalogue_plugin/image45.png)
+
+# Add subscription
+
+Now that have successfully configured the liferay pages to use the plugin, you must add a subscription with IoT Catalogue
+
+* Open the left menu by using the menu icon on the top left
+* Then go to Content & Data -> IoT Catalogue Element List -> Add Subscription 
+
+![Add subscription](images/use_iot_catalogue_plugin/image54.png)
+![Add subscription](images/use_iot_catalogue_plugin/image46.png)
+![Add subscription](images/use_iot_catalogue_plugin/image47.png)
