@@ -190,3 +190,15 @@ Now that have successfully configured the liferay pages to use the plugin, you m
 * Select save and you must know have a sucessfully subscription
 
 ![Add subscription](images/use_iot_catalogue_plugin/image48.png)
+
+* You know should be able to see the iot catalogue components and validations by navigating on the listing pages, you can click in a item to see more details about the component/validation
+
+![Listing Page](images/use_iot_catalogue_plugin/image49.png)
+![Listing Page](images/use_iot_catalogue_plugin/image50.png)
+![Listing Page](images/use_iot_catalogue_plugin/image51.png)
+![Listing Page](images/use_iot_catalogue_plugin/image52.png)
+
+* You can also use liferay built in search, to look for IoT Component validations and components
+
+![Search](images/use_iot_catalogue_plugin/image55.png)
+![Search](images/use_iot_catalogue_plugin/image56.png)
