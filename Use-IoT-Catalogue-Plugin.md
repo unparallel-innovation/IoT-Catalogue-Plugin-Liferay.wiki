@@ -104,3 +104,13 @@ You must be logged in with an Administrator user
 Since this plugin is embedding the IoT Catalogue page on a liferay instance and we want IoT Catalogue page cards to redirect to our liferay page we must create a page to process the redirect from IoT Catalogue.
 
 ## Create page to process redirect for IoT Catalogue Component
+
+* Move the mouse over the navigation menu
+* And select + -> Add Page
+
+![Add page](images/use_iot_catalogue_plugin/image26.png)
+
+* Select Blank, enter the name of the page and click on Add
+
+![Add page](images/use_iot_catalogue_plugin/image3.png)
+![Add page](images/use_iot_catalogue_plugin/image27.png)
