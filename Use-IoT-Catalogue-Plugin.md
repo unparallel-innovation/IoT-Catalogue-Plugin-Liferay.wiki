@@ -23,5 +23,8 @@ You must be logged in with an Administrator user
 ![Add page fragment](images/use_iot_catalogue_plugin/image6.png)
 
 * On the right area go to Fragments -> Container and drag "Container" to the middle area
+* Then click on the container and set the container width to "Fixed Width"
 
 ![Add page fragment](images/use_iot_catalogue_plugin/image7.png)
+![Set container](images/use_iot_catalogue_plugin/image8.png)
+
