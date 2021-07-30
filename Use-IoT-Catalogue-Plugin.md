@@ -64,10 +64,10 @@ You must be logged in with an Administrator user
 ![Add page](images/use_iot_catalogue_plugin/image3.png)
 ![Add page](images/use_iot_catalogue_plugin/image16.png)
 
-* On the right area go to Widgets -> Content Managemet and drag "IoT Component List Header" to the middle area
+* On the right area go to Widgets -> Content Managemet and drag "IoT Validation List Header" to the middle area
 
-![Add fragment](images/use_iot_catalogue_plugin/image5.png)
-![Add page fragment](images/use_iot_catalogue_plugin/image6.png)
+![Add fragment](images/use_iot_catalogue_plugin/image17.png)
+![Add page fragment](images/use_iot_catalogue_plugin/image17.png)
 
 * On the right area go to Fragments -> Container and drag "Container" to the middle area
 * Then click on the container and set the container width to "Fixed Width"
