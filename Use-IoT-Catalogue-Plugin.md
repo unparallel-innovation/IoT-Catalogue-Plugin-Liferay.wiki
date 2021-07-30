@@ -28,3 +28,6 @@ You must be logged in with an Administrator user
 ![Add page fragment](images/use_iot_catalogue_plugin/image7.png)
 ![Set container](images/use_iot_catalogue_plugin/image8.png)
 
+* On the right area go to Widgets -> Highlighted (or Content Managemet) and drag "Asset Publisher" to the container created on the previous step
+
+![Add asset publisher](images/use_iot_catalogue_plugin/image9.png)
