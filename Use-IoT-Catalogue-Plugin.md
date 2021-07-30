@@ -1,1 +1,1 @@
-![asd](use_iot_catalogue_plugin/image1.png)
+![asd](images/use_iot_catalogue_plugin/image1.png)
