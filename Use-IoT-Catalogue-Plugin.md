@@ -132,3 +132,8 @@ Since this plugin is embedding the IoT Catalogue page on a liferay instance and 
 * On the right area go to Widgets -> Content Managemet and drag "IoT Component Element Renderer" to the container created on the previous step
 
 ![Add element renderer](images/use_iot_catalogue_plugin/image34.png)
+
+* Publish the page by clicking on the top right "Publish" button
+
+![Publish the page](images/use_iot_catalogue_plugin/image35.png)
+
