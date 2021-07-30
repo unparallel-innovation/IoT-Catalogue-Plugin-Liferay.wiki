@@ -122,3 +122,13 @@ Since this plugin is embedding the IoT Catalogue page on a liferay instance and 
 ![Hide page](images/use_iot_catalogue_plugin/image28.png)
 ![Hide page](images/use_iot_catalogue_plugin/image29.png)
 ![Hide page](images/use_iot_catalogue_plugin/image30.png)
+
+* On the right area go to Fragments -> Container and drag "Container" to the middle area
+* Then click on the container and set the container width to "Fixed Width"
+
+![Add container](images/use_iot_catalogue_plugin/image32.png)
+![Add container](images/use_iot_catalogue_plugin/image33.png)
+
+* On the right area go to Widgets -> Content Managemet and drag "IoT Component Element Renderer" to the container created on the previous step
+
+![Add element renderer](images/use_iot_catalogue_plugin/image34.png)
