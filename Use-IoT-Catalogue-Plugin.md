@@ -31,3 +31,7 @@ You must be logged in with an Administrator user
 * On the right area go to Widgets -> Highlighted (or Content Managemet) and drag "Asset Publisher" to the container created on the previous step
 
 ![Add asset publisher](images/use_iot_catalogue_plugin/image9.png)
+
+* Open asset publisher configuration by moving the mouse over the asset publisher, selecting the 3 dots menu (top right) and then Configuration
+
+![Configure asset publisher](images/use_iot_catalogue_plugin/image9.png)
