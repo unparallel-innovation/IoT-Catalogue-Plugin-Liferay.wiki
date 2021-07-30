@@ -1,1 +1,2 @@
-Welcome to the iot-catalogue-plugin-liferay wiki!
+This wiki helps you on how 
+[[Import project to eclipse]]
