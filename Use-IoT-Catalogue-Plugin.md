@@ -72,20 +72,20 @@ You must be logged in with an Administrator user
 * On the right area go to Fragments -> Container and drag "Container" to the middle area
 * Then click on the container and set the container width to "Fixed Width"
 
-![Add page fragment](images/use_iot_catalogue_plugin/image7.png)
-![Set container](images/use_iot_catalogue_plugin/image8.png)
+![Add page fragment](images/use_iot_catalogue_plugin/image18.png)
+![Set container](images/use_iot_catalogue_plugin/image19.png)
 
 * On the right area go to Widgets -> Highlighted (or Content Managemet) and drag "Asset Publisher" to the container created on the previous step
 
-![Add asset publisher](images/use_iot_catalogue_plugin/image9.png)
+![Add asset publisher](images/use_iot_catalogue_plugin/image20.png)
 
 * Open asset publisher configuration by moving the mouse over the asset publisher, selecting the 3 dots menu (top right) and then Configuration
 
-![Configure asset publisher](images/use_iot_catalogue_plugin/image10.png)
+![Configure asset publisher](images/use_iot_catalogue_plugin/image21.png)
 
-* Go to Asset Selection -> Source and select "IoT Catalogue Component"
+* Go to Asset Selection -> Source and select "IoT Catalogue Validation"
 
-![Configure asset publisher](images/use_iot_catalogue_plugin/image11.png)
+![Configure asset publisher](images/use_iot_catalogue_plugin/image22.png)
 
 * Go to Display Settings and enable pagination by going to Pagination Type and selecting "Regular"
 * You can select also a different template by going to the Display Template option
