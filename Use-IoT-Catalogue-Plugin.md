@@ -34,4 +34,4 @@ You must be logged in with an Administrator user
 
 * Open asset publisher configuration by moving the mouse over the asset publisher, selecting the 3 dots menu (top right) and then Configuration
 
-![Configure asset publisher](images/use_iot_catalogue_plugin/image9.png)
+![Configure asset publisher](images/use_iot_catalogue_plugin/image10.png)
