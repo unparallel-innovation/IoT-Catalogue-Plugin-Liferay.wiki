@@ -1,0 +1,94 @@
+
+## Create page to list the IoT Catalogue components
+
+* Move the mouse over the navigation menu
+* And select + -> Add Page
+
+![Add page](images/use_iot_catalogue_plugin/image2.png)
+
+* Select Blank, enter the name of the page and click on Add
+
+![Add page](images/use_iot_catalogue_plugin/image3.png)
+![Add page](images/use_iot_catalogue_plugin/image4.png)
+
+* On the right area go to Widgets -> Content Managemet and drag "IoT Component List Header" to the middle area
+
+![Add fragment](images/use_iot_catalogue_plugin/image5.png)
+![Add page fragment](images/use_iot_catalogue_plugin/image6.png)
+
+* On the right area go to Fragments -> Container and drag "Container" to the middle area
+* Then click on the container and set the container width to "Fixed Width"
+
+![Add page fragment](images/use_iot_catalogue_plugin/image7.png)
+![Set container](images/use_iot_catalogue_plugin/image8.png)
+
+* On the right area go to Widgets -> Highlighted (or Content Managemet) and drag "Asset Publisher" to the container created on the previous step
+
+![Add asset publisher](images/use_iot_catalogue_plugin/image9.png)
+
+* Open asset publisher configuration by moving the mouse over the asset publisher, selecting the 3 dots menu (top right) and then Configuration
+
+![Configure asset publisher](images/use_iot_catalogue_plugin/image10.png)
+
+* Go to Asset Selection -> Source and select "IoT Catalogue Component"
+
+![Configure asset publisher](images/use_iot_catalogue_plugin/image11.png)
+
+* Go to Display Settings and enable pagination by going to Pagination Type and selecting "Regular"
+* You can select also a different template by going to the Display Template option
+* On the bottom right select save then close
+
+![Configure asset publisher](images/use_iot_catalogue_plugin/image12.png)
+
+* Publish the page by clicking on the top right "Publish" button
+
+![Publish component page](images/use_iot_catalogue_plugin/image13.png)
+
+* The component page is now published and available
+
+## Create page to list the IoT Catalogue validations
+
+* Move the mouse over the navigation menu
+* And select + -> Add Page
+
+![Add page](images/use_iot_catalogue_plugin/image15.png)
+
+* Select Blank, enter the name of the page and click on Add
+
+![Add page](images/use_iot_catalogue_plugin/image3.png)
+![Add page](images/use_iot_catalogue_plugin/image16.png)
+
+* On the right area go to Widgets -> Content Managemet and drag "IoT Validation List Header" to the middle area
+
+![Add fragment](images/use_iot_catalogue_plugin/image53.png)
+![Add page fragment](images/use_iot_catalogue_plugin/image17.png)
+
+* On the right area go to Fragments -> Container and drag "Container" to the middle area
+* Then click on the container and set the container width to "Fixed Width"
+
+![Add page fragment](images/use_iot_catalogue_plugin/image18.png)
+![Set container](images/use_iot_catalogue_plugin/image19.png)
+
+* On the right area go to Widgets -> Highlighted (or Content Managemet) and drag "Asset Publisher" to the container created on the previous step
+
+![Add asset publisher](images/use_iot_catalogue_plugin/image20.png)
+
+* Open asset publisher configuration by moving the mouse over the asset publisher, selecting the 3 dots menu (top right) and then Configuration
+
+![Configure asset publisher](images/use_iot_catalogue_plugin/image21.png)
+
+* Go to Asset Selection -> Source and select "IoT Catalogue Validation"
+
+![Configure asset publisher](images/use_iot_catalogue_plugin/image22.png)
+
+* Go to Display Settings and enable pagination by going to Pagination Type and selecting "Regular"
+* You can select also a different template by going to the Display Template option
+* On the bottom right select save then close
+
+![Configure asset publisher](images/use_iot_catalogue_plugin/image23.png)
+
+* Publish the page by clicking on the top right "Publish" button
+
+![Publish validation page](images/use_iot_catalogue_plugin/image25.png)
+
+* The validation page is now published and available
