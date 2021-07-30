@@ -91,10 +91,10 @@ You must be logged in with an Administrator user
 * You can select also a different template by going to the Display Template option
 * On the bottom right select save then close
 
-![Configure asset publisher](images/use_iot_catalogue_plugin/image12.png)
+![Configure asset publisher](images/use_iot_catalogue_plugin/image23.png)
 
 * Publish the page by clicking on the top right "Publish" button
 
-![Publish component page](images/use_iot_catalogue_plugin/image13.png)
+![Publish validation page](images/use_iot_catalogue_plugin/image25.png)
 
-* The component page is now published and available
+* The validation page is now published and available
