@@ -66,7 +66,7 @@ You must be logged in with an Administrator user
 
 * On the right area go to Widgets -> Content Managemet and drag "IoT Validation List Header" to the middle area
 
-![Add fragment](images/use_iot_catalogue_plugin/image17.png)
+![Add fragment](images/use_iot_catalogue_plugin/image53.png)
 ![Add page fragment](images/use_iot_catalogue_plugin/image17.png)
 
 * On the right area go to Fragments -> Container and drag "Container" to the middle area
