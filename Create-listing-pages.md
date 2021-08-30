@@ -42,7 +42,7 @@
 
 * Publish the page by clicking on the top right "Publish" button
 
-![Publish component page](images/use_iot_catalogue_plugin/image13.png)
+![Publish component page](images/use_iot_catalogue_plugin/image14.png)
 
 * The component page is now published and available
 
