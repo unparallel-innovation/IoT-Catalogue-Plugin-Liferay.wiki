@@ -92,3 +92,7 @@
 ![Publish validation page](images/use_iot_catalogue_plugin/image25.png)
 
 * The validation page is now published and available
+
+You can go to the next step
+
+[[Create pages to process redirect from IoT Catalogue]]
