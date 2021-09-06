@@ -29,7 +29,7 @@ We verified this issue on version 7.3.5 CE GA6 of the portal, we overcome this s
 
 You can follow the following steps to test if this issue happens on your instance:
 * Login with an admin account
-* [Create a "Basic Content Asset"](https://help.liferay.com/hc/en-us/articles/360017892812-Creating-Web-Content), Side menu -> Content & Data -> Web Content -> Add Icon -> Basic Web Content
+* [Create a "Basic WebContent" Asset](https://help.liferay.com/hc/en-us/articles/360017892812-Creating-Web-Content), Side menu -> Content & Data -> Web Content -> Add Icon -> Basic Web Content
 * Logout or switch to a non admin user
 * Search for the asset you added and then try to open it
 * If you see a blank its because the issue is present on your liferay instance version
