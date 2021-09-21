@@ -42,4 +42,4 @@ In order to feed the data persistence layer of the Liferay instance with IoT Cat
 * When the data changes on IoT Catalogue a real time update is sent to the Liferay instance in order to keep the Liferay db up to date.
 * When the user removes the data description from the Liferay instance, all the data persisted on the Liferay instance is deleted.
 
-The following section will give more details about the structure for each entity.
+The following [section](https://github.com/unparallel-innovation/iot-catalogue-plugin-liferay/wiki/Block-Diagram) will give more details about the structure for each entity.
