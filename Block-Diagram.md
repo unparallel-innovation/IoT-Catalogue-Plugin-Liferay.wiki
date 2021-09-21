@@ -17,4 +17,4 @@ The following diagram gives a more detailed view for each entity and its endpoin
 * **Subscribe to data:** Provides a data subscription to the Liferay Instance.
 * **Call API methods:** Used to obtain the URL iframe and the image URL for each element.
 
-The following section give details about the interactions required between both entities for data subscription.
+The following [section](https://github.com/unparallel-innovation/iot-catalogue-plugin-liferay/wiki/Data-flows-between-entities) give details about the interactions required between both entities for data subscription.
