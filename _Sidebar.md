@@ -1,3 +1,6 @@
+* [[IoT Catalogue plugin architecture]]
+  * [[Block Diagram]]
+  * [[Data flows between entities]]
 * [[Import project to eclipse]]
 * [[IoT Catalogue plugin usage guide]]
   * [[Create listing pages]]
