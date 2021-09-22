@@ -1,4 +1,4 @@
-This plugin allows to show on a Liferay instance the content of IoT Catalogue elements (components and validations), they will be integrated with the Liferay ecosystem therefore the elements will be displayed using the portal theme and they will be searchable using the Liferay default search engine.   
+This plugin allows a Liferay instance to show the content of IoT Catalogue elements (components and validations), they will be integrated with the Liferay ecosystem therefore the elements will be displayed using the portal theme and they will be searchable using the Liferay default search engine.   
 
 
 <p align="center">
