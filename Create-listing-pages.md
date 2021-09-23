@@ -11,7 +11,7 @@
 ![Add page](images/use_iot_catalogue_plugin/image3.png)
 ![Add page](images/use_iot_catalogue_plugin/image4.png)
 
-* On the right area go to Widgets -> Content Managemet and drag "IoT Component List Header" to the middle area
+* On the right area go to Widgets -> Content management and drag "IoT Component List Header" to the middle area
 
 ![Add fragment](images/use_iot_catalogue_plugin/image5.png)
 ![Add page fragment](images/use_iot_catalogue_plugin/image6.png)
@@ -22,7 +22,7 @@
 ![Add page fragment](images/use_iot_catalogue_plugin/image7.png)
 ![Set container](images/use_iot_catalogue_plugin/image8.png)
 
-* On the right area go to Widgets -> Highlighted (or Content Managemet) and drag "Asset Publisher" to the container created on the previous step
+* On the right area go to Widgets -> Highlighted (or Content management) and drag "Asset Publisher" to the container created on the previous step
 
 ![Add asset publisher](images/use_iot_catalogue_plugin/image9.png)
 
@@ -58,7 +58,7 @@
 ![Add page](images/use_iot_catalogue_plugin/image3.png)
 ![Add page](images/use_iot_catalogue_plugin/image16.png)
 
-* On the right area go to Widgets -> Content Managemet and drag "IoT Validation List Header" to the middle area
+* On the right area go to Widgets -> Content management and drag "IoT Validation List Header" to the middle area
 
 ![Add fragment](images/use_iot_catalogue_plugin/image53.png)
 ![Add page fragment](images/use_iot_catalogue_plugin/image17.png)
@@ -69,7 +69,7 @@
 ![Add page fragment](images/use_iot_catalogue_plugin/image18.png)
 ![Set container](images/use_iot_catalogue_plugin/image19.png)
 
-* On the right area go to Widgets -> Highlighted (or Content Managemet) and drag "Asset Publisher" to the container created on the previous step
+* On the right area go to Widgets -> Highlighted (or Content management) and drag "Asset Publisher" to the container created on the previous step
 
 ![Add asset publisher](images/use_iot_catalogue_plugin/image20.png)
 
