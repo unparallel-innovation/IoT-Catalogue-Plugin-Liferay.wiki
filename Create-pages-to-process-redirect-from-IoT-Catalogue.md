@@ -27,7 +27,7 @@ Since this plugin is embedding the IoT Catalogue page on a liferay instance and 
 ![Add container](images/use_iot_catalogue_plugin/image32.png)
 ![Add container](images/use_iot_catalogue_plugin/image33.png)
 
-* On the right area go to Widgets -> Content Managemet and drag "IoT Component Element Renderer" to the container created on the previous step
+* On the right area go to Widgets -> Content management and drag "IoT Component Element Renderer" to the container created on the previous step
 
 ![Add element renderer](images/use_iot_catalogue_plugin/image34.png)
 
@@ -61,7 +61,7 @@ Since this plugin is embedding the IoT Catalogue page on a liferay instance and 
 ![Add container](images/use_iot_catalogue_plugin/image42.png)
 ![Add container](images/use_iot_catalogue_plugin/image43.png)
 
-* On the right area go to Widgets -> Content Managemet and drag "IoT Validation Element Renderer" to the container created on the previous step
+* On the right area go to Widgets -> Content management and drag "IoT Validation Element Renderer" to the container created on the previous step
 
 ![Add element renderer](images/use_iot_catalogue_plugin/image44.png)
 
