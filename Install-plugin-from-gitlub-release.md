@@ -2,7 +2,7 @@ Installing the plugin on a Liferay instance can be done using the "Install from 
 
 # Obtain the URL for the plugin release
 
-* Go to the release page
+* Go to the release page on this repository
 
 ![Install plugin](images/installPluginFromWeb/image1_3.png)
 
