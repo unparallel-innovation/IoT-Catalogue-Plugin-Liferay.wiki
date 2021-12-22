@@ -15,6 +15,7 @@ Now that have successfully configured the liferay pages to use the plugin, you m
 * Select save and you must know have a successfully subscription
 
 ![Add subscription](images/usage/subscription/image4.png)
+![Add subscription](images/usage/subscription/image5.png)
 
 * Now you should be able to see the IoT catalogue components and validations by navigating on the listing pages, you can filter by tag and click in a item to see more details about the component/validation
 
