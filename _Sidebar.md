@@ -9,7 +9,6 @@
   * [[Create pages to process redirect from IoT Catalogue]]
     * [Redirect to Component page](Create-pages-to-process-redirect-from-IoT-Catalogue#create-page-to-process-redirect-for-iot-catalogue-component)
     * [Redirect to Validation page](Create-pages-to-process-redirect-from-IoT-Catalogue#create-page-to-process-redirect-for-iot-catalogue-validation)
-
   * [[Group assets by tag]]
 * [[Add subscription]]
 * [[Manage integration with liferay]]
