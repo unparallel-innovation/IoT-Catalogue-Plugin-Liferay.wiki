@@ -1,10 +1,10 @@
 
-This wiki helps you on how to install this plugin into your IDE (eclipse), and how to configure the liferay instance to integrate data from IoT Catalogue with the liferay portal
+This wiki helps you on how to install this plugin from the release, and how to configure the liferay instance to integrate data from IoT Catalogue with the liferay portal
 
 
-## How to clone the plugin from this repository to a eclipse workspace
+## How to clone the plugin from the release of this repository
 
-[[Import project to eclipse]]
+[[Install plugin from gitlub releases]]
 
 ## If you already have the plugin installed on your instance you can skip to this step
 
