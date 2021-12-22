@@ -4,7 +4,7 @@ This wiki helps you on how to install this plugin from the release, and how to c
 
 ## How to clone the plugin from the release of this repository
 
-[[Install plugin from gitlub releases]]
+[[Install plugin from gitlub release]]
 
 ## If you already have the plugin installed on your instance you can skip to this step
 
