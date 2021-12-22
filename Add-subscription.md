@@ -1,11 +1,11 @@
 Now that have successfully configured the liferay pages to use the plugin, you must add a subscription with IoT Catalogue
 
 * Open the left menu by using the menu icon on the top left
-* Then go to Content & Data -> IoT Catalogue Element List -> Add Subscription 
+* Then go to Content & Data -> IoT Catalogue Element List -> Add Subscription
 
-![Add subscription](images/use_iot_catalogue_plugin/image54.png)
-![Add subscription](images/use_iot_catalogue_plugin/image46.png)
-![Add subscription](images/use_iot_catalogue_plugin/image47.png)
+![Add subscription](images/usage/subscription/image1.png)
+![Add subscription](images/usage/subscription/image2.png)
+![Add subscription](images/usage/subscription/image3.png)
 
 * Set subscription data
 * Enter the token you obtained
@@ -14,16 +14,16 @@ Now that have successfully configured the liferay pages to use the plugin, you m
 * Select the site where the data should be available
 * Select save and you must know have a successfully subscription
 
-![Add subscription](images/use_iot_catalogue_plugin/image48.png)
+![Add subscription](images/usage/subscription/image4.png)
 
-* Now you should be able to see the iot catalogue components and validations by navigating on the listing pages, you can click in a item to see more details about the component/validation
+* Now you should be able to see the IoT catalogue components and validations by navigating on the listing pages, you can filter by tag and click in a item to see more details about the component/validation
 
-![Listing Page](images/use_iot_catalogue_plugin/image49.png)
-![Listing Page](images/use_iot_catalogue_plugin/image50.png)
-![Listing Page](images/use_iot_catalogue_plugin/image51.png)
-![Listing Page](images/use_iot_catalogue_plugin/image52.png)
+![Listing Page](images/usage/listing/components/image1.png)
+![Listing Page](images/usage/listing/components/image2.png)
+![Listing Page](images/usage/listing/components/image3.png)
 
 * You can also use liferay built in search, to look for IoT Component validations and components
 
-![Search](images/use_iot_catalogue_plugin/image55.png)
-![Search](images/use_iot_catalogue_plugin/image56.png)
+![Search](images/usage/search/image1.png)
+![Search](images/usage/search/image2.png)
+![Search](images/usage/search/image3.png)
