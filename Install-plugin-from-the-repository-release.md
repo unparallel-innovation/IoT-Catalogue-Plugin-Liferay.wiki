@@ -17,7 +17,7 @@ Installing the plugin on a Liferay instance can be done using the "Install from 
 ![Install plugin](images/installPluginFromWeb/image3_3.png)
 ![Install plugin](images/installPluginFromWeb/image5_3.png)
 
-* Open "Install from URL" popup, top menu -> "Install from URL"
+* Open "Install from URL" popup, top menu (top right) -> "Install from URL"
 
 ![Install plugin](images/installPluginFromWeb/image6_3.png)
 
