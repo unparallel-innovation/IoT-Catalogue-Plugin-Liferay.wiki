@@ -1,4 +1,4 @@
-Now that have successfully configured the liferay pages to use the plugin, you must add a subscription with IoT Catalogue
+In order to add data from IoT Catalogue to the liferay instance you must add a subscription with IoT Catalogue
 
 * Open the left menu by using the menu icon on the top left
 * Then go to Content & Data -> IoT Catalogue Element List -> Add Subscription
