@@ -9,7 +9,8 @@ In order to add data from IoT Catalogue to the liferay instance you must add a s
 
 * Set subscription data
 * Enter the token you obtained
-* For component page path and validation page path, enter the relative path to the process redirect pages you created on the previous step
+* For component page path and validation page path, enter the relative path to the redirect pages
+  * Later on wiki an guide will explain how to create those pages
 * Select the user which "owns" the data on the liferay instance
 * Select the site where the data should be available
 * Select save and you must know have a successfully subscription
