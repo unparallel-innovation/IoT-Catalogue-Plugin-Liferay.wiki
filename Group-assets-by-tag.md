@@ -51,7 +51,7 @@ This page demonstrates how to create a page allowing to show side by side valida
 
 ![Add page](images/usage/listByDomain/image14.png)
 
-* Publish the page, after publishing the page showing both domains side by side is available
+* After publishing tha page two lists with different validations from different domains will be displayed
 
 ![Add page](images/usage/listByDomain/image15.png)
 ![Add page](images/usage/listByDomain/image16.png)
