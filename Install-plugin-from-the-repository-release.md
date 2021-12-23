@@ -2,9 +2,7 @@ Installing the plugin on a Liferay instance can be done using the "Install from 
 
 # Obtain the URL for the plugin release
 
-[Latest release](https://github.com/unparallel-innovation/iot-catalogue-plugin-liferay/releases/latest)
-
-* Go to the release page on this repository
+* Go to the [release](https://github.com/unparallel-innovation/iot-catalogue-plugin-liferay/releases/latest) page on this repository
 
 ![Install plugin](images/installPluginFromWeb/image1_3.png)
 
