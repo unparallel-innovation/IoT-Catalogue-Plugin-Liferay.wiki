@@ -51,6 +51,8 @@ This page demonstrates how to create a page allowing to show side by side valida
 
 ![Add page](images/usage/listByDomain/image14.png)
 
+* Repeat the previous steps, for the Asset Publisher located on the right side
+
 * After publishing tha page two lists with different validations from different domains will be displayed
 
 ![Add page](images/usage/listByDomain/image15.png)
