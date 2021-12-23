@@ -69,3 +69,7 @@ Since this plugin is embedding the IoT Catalogue page on a liferay instance and 
 * Publish the page by clicking on the top right "Publish" button
 
 ![Add page](images/redirectPages/validations/image10.png)
+
+You can go to the next step
+
+[[Group assets by tag]]
