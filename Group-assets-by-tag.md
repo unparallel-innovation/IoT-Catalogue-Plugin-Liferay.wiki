@@ -39,7 +39,7 @@ This page demonstrates how to create a page allowing to show side by side valida
 
 ![Add page](images/usage/listByDomain/image11.png)
 
-* Under "Asset Selection" tab select an tag to filter the assets, "IoT Catalogue Validation" was chosen as a Asset Type
+* Under "Asset Selection" tab select an tag to filter the assets under the "Filter" section, "IoT Catalogue Validation" was chosen as a Asset Type
 
 ![Add page](images/usage/listByDomain/image12.png)
 
