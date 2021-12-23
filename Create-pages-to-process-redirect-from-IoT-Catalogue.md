@@ -14,7 +14,7 @@ Since this plugin is embedding the IoT Catalogue page on a liferay instance and 
 ![Add page](images/redirectPages/components/image3.png)
 
 * Since this page is just to process the redirect, it can be hidden from the top menu
-* On the top right select the gear the toggle "Hidden from navigation menu widget" toggle
+* On the top right select the gear, then toggle "Hidden" from navigation menu widget" toggle
 * Go to the bottom of the page, select save then cancel to close the configuration page
 
 ![Add page](images/redirectPages/components/image4.png)
@@ -49,7 +49,7 @@ Since this plugin is embedding the IoT Catalogue page on a liferay instance and 
 ![Add page](images/redirectPages/validations/image3.png)
 
 * Since this page is just to process the redirect, it can be hidden from the top menu
-* On the top right select the gear the toggle "Hidden from navigation menu widget" toggle
+* On the top right select the gear, then toggle "Hidden" from navigation menu widget" toggle
 * Go to the bottom of the page, select save then cancel to close the configuration page
 
 ![Add page](images/redirectPages/validations/image4.png)
