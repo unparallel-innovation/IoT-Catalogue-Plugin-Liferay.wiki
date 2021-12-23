@@ -15,7 +15,7 @@ Select Blank, enter the name of the page and click on Add
 
 ![Add page](images/listPages/components/image4.png)
 
-* Repeat the last step for "Container" element
+* Repeat the last step for the "Container" element, and place them below the header component
 * Then click on the container and set the container width to "Fixed Width"
 
 ![Add page](images/listPages/components/image5.png)
@@ -69,7 +69,7 @@ Select Blank, enter the name of the page and click on Add
 
 ![Add page](images/listPages/validations/image4.png)
 
-* Repeat the last step for "Container" element
+* Repeat the last step for the "Container" element, and place them below the header component
 * Then click on the container and set the container width to "Fixed Width"
 
 ![Add page](images/listPages/validations/image5.png)
