@@ -35,7 +35,6 @@ Select Blank, enter the name of the page and click on Add
 
 * Go to Display Settings and enable pagination by going to Pagination Type and selecting "Regular"
 * You can select also a different template by going to the Display Template option
-* On the bottom right select save then close
 
 ![Add page](images/listPages/components/image10.png)
 
@@ -89,7 +88,6 @@ Select Blank, enter the name of the page and click on Add
 
 * Go to Display Settings and enable pagination by going to Pagination Type and selecting "Regular"
 * You can select also a different template by going to the Display Template option
-* On the bottom right select save then close
 
 ![Add page](images/listPages/validations/image10.png)
 
