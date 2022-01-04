@@ -16,3 +16,8 @@ Gives a summary of the validation
 ![Validation Detail](images/detailsPage/validation/image2r.png)
 ## List of all places of the validation
 ![Validation Detail](images/detailsPage/validation/image2p.png)
+
+## Validation selector
+
+* Allows to see detailed information of a child validation
+![Validation Detail](images/detailsPage/validation/image3.png)
