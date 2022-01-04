@@ -1,7 +1,18 @@
-## Intro
+# Intro
 
 * Contains the image of the validation (if exists)
 * A title and a description is provided allowing the user whats the validation is used for
 * Contains tags with the validadion characterization 
 
 ![Validation Detail](images/detailsPage/validation/image1.png)
+
+# Summary
+
+Gives a summary of the validation
+
+* Global statitics of the validations
+![Validation Detail](images/detailsPage/validation/image2s.png)
+* Regions available on the validation
+![Validation Detail](images/detailsPage/validation/image2r.png)
+* List of all places of the validation
+![Validation Detail](images/detailsPage/validation/image2p.png)
