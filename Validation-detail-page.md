@@ -10,9 +10,9 @@
 
 Gives a summary of the validation
 
-* Global statitics of the validations
+## Global statitics of the validations
 ![Validation Detail](images/detailsPage/validation/image2s.png)
-* Regions available on the validation
+## Regions available on the validation
 ![Validation Detail](images/detailsPage/validation/image2r.png)
-* List of all places of the validation
+## List of all places of the validation
 ![Validation Detail](images/detailsPage/validation/image2p.png)
