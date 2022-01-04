@@ -4,4 +4,22 @@
 * A title and a description is provided allowing the user whats the validation is used for
 * Contains tags with the validadion characterization 
 
-![Validation Detail](images/detailsPage/component/image1.png)
+![Component Detail](images/detailsPage/component/image1.png)
+
+# Components
+
+* Child componente of this component
+
+![Component Detail](images/detailsPage/component/image2.png)
+
+# Stores
+
+* List of stores of the component an its childs
+
+![Component Detail](images/detailsPage/component/image3.png)
+
+# Used on
+
+* Where the component is used
+
+![Component Detail](images/detailsPage/component/image4.png)
