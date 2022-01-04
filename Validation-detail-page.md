@@ -29,3 +29,42 @@ Gives a summary of the validation
 
 ![Validation Detail](images/detailsPage/validation/image4.png)
 
+# Places
+
+* List of the places for the selected validation
+
+![Validation Detail](images/detailsPage/validation/image5.png)
+
+# Team
+
+* Information regarding the contact and entities of the validation
+
+![Validation Detail](images/detailsPage/validation/image6.png)
+
+# Characterization
+
+## Problems and tags
+
+![Validation Detail](images/detailsPage/validation/image7.png)
+
+## Solution
+
+![Validation Detail](images/detailsPage/validation/image8.png)
+
+# KPI
+
+* Key performance indicators for the validation
+
+![Validation Detail](images/detailsPage/validation/image9.png)
+
+# Media gallery
+
+* Media gallery containing photos and videos for the validation
+
+![Validation Detail](images/detailsPage/validation/image10.png)
+
+# Documentation
+
+* Contains guides and web site regarding the validation
+
+![Validation Detail](images/detailsPage/validation/image11.png)
