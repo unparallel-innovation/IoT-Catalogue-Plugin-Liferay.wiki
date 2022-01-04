@@ -3,7 +3,6 @@
   * [[Data flows between entities]]
 * [[Install plugin from the repository release]]
 * [[Add subscription]]
-* DDDD
 * [[IoT Catalogue plugin usage guide]]
   * [[Create listing pages]]
     * [Create page to list the IoT Catalogue components](Create-listing-pages#create-page-to-list-the-iot-catalogue-components)
