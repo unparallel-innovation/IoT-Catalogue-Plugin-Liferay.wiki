@@ -20,10 +20,12 @@ Gives a summary of the validation
 # Validation selector
 
 * Allows to see detailed information of a child validation
+
 ![Validation Detail](images/detailsPage/validation/image3.png)
 
 # Selected validation intro
 
 * Shows the status and statistics of the validation
+
 ![Validation Detail](images/detailsPage/validation/image4.png)
 
