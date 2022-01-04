@@ -13,5 +13,8 @@
   * [[Add tag navigation widget]]
   * [[Group assets by tag]]
   * [[Usage examples]]
+* Detail page
+  * [[Component detail page]]
+  * [[Validation detail page]]
 * [[Manage integration with liferay]]
 * [[Known Issues]]
