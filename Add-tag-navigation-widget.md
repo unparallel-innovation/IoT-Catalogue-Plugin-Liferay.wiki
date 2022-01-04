@@ -1,0 +1,26 @@
+This page explains how to add a tag navigation list to the listing page, allowing to filter the assets through tag selection.
+
+# Adding "Tags Navigation" widget
+
+* Edit the page where you want to add the widget
+* Drag the the widget "Tags Navigation" to the left area
+
+![Tags Navigation](images/addTagNavigation/image1.png)
+![Tags Navigation](images/addTagNavigation/image2.png)
+![Tags Navigation](images/addTagNavigation/image3.png)
+
+# Fit the widget with other widgets
+
+* Expand the container widger
+* Drag the widget above to the asset publisher
+* You can adjust the widget styling such as text aligning using the selector on the right
+
+![Tags Navigation](images/addTagNavigation/image4_2.png)
+![Tags Navigation](images/addTagNavigation/image5.png)
+![Tags Navigation](images/addTagNavigation/image6.png)
+
+# Usage
+
+* Now is possible to filter the content on the asset publisher, by selecting the tag on the top
+
+![Tags Navigation](images/addTagNavigation/image7.png)
