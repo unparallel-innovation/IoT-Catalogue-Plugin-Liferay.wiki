@@ -11,9 +11,10 @@ This page explains how to add a tag navigation list to the listing page, allowin
 
 # Adjust the position of the widget
 
-* Expand the "container"
-* Drag the widget above to the asset publisher
-* You can adjust the widget styling such as text aligning using the selector on the right
+* On the right selection
+  * Expand the "container"
+  * Drag the widget above to the asset publisher
+* You can adjust the widget styling such as text aligning by selecting the tag widget
 
 ![Tags Navigation](images/addTagNavigation/image4_2.png)
 ![Tags Navigation](images/addTagNavigation/image5.png)
