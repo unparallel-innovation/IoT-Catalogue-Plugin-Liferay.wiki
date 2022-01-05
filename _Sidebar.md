@@ -15,6 +15,6 @@
   * [[Usage examples]]
 * [[Detail page]]
   * [[Component detail page]]
-  * [[Validation detail page]]
+  * [[Use Case detail page]]
 * [[Manage integration with liferay]]
 * [[Known Issues]]
