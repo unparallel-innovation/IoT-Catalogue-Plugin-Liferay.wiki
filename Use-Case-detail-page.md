@@ -1,39 +1,39 @@
 # Intro
 
-* Contains the image of the validation (if exists)
-* A title and a description is provided allowing the user whats the validation is used for
+* Contains the image of the use case (if exists)
+* A title and a description is provided allowing the user whats the use case is used for
 * Contains tags with the validadion characterization 
 
-![Validation Detail](images/detailsPage/validation/image1.png)
+![Use Case Detail](images/detailsPage/validation/image1.png)
 
 # Summary
 
-Gives a summary of the validation
+Gives a summary of the use case
 
-## Global statitics of the validations
-![Validation Detail](images/detailsPage/validation/image2s.png)
-## Regions available on the validation
-![Validation Detail](images/detailsPage/validation/image2r.png)
-## List of all places of the validation
-![Validation Detail](images/detailsPage/validation/image2p.png)
+## Global statitics of the use case
+![Use Case Detail](images/detailsPage/validation/image2s.png)
+## Regions available on the use case
+![Use Case Detail](images/detailsPage/validation/image2r.png)
+## List of all places of the use case
+![Use Case Detail](images/detailsPage/validation/image2p.png)
 
 # Validation selector
 
-* Allows to see detailed information of a child validation
+* Allows to see detailed information of a validation
 
-![Validation Detail](images/detailsPage/validation/image3.png)
+![Use Case Detail](images/detailsPage/validation/image3.png)
 
 # Selected validation intro
 
 * Shows the status and statistics of the validation
 
-![Validation Detail](images/detailsPage/validation/image4.png)
+![Use Case Detail](images/detailsPage/validation/image4.png)
 
 # Places
 
 * List of the places for the selected validation
 
-![Validation Detail](images/detailsPage/validation/image5.png)
+![Use Case Detail](images/detailsPage/validation/image5.png)
 
 # Team
 
