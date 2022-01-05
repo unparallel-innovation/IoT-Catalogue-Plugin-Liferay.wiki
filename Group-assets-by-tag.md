@@ -16,28 +16,28 @@ This page demonstrates how to create a page allowing to show side by side valida
 
 * Add a container and set the width to "fixed width"
 
-![Add page](images/usage/listByDomain/image4.png)
-![Add page](images/usage/listByDomain/image5.png)
+![Add page](images/usage/listByDomain/image4_2.png)
+![Add page](images/usage/listByDomain/image5_2.png)
 
 * Add a grid and set the "Number of Modules" to 2
 
-![Add page](images/usage/listByDomain/image6.png)
-![Add page](images/usage/listByDomain/image7.png)
+![Add page](images/usage/listByDomain/image6_2.png)
+![Add page](images/usage/listByDomain/image7_2.png)
 
 * Add an text element to both modules, define a domain name and define "Text Align" to center under the "Styles" tab
 
-![Add page](images/usage/listByDomain/image8.png)
-![Add page](images/usage/listByDomain/image9.png)
+![Add page](images/usage/listByDomain/image8_2.png)
+![Add page](images/usage/listByDomain/image9_2.png)
 
 * Add an asset publisher to both modules under the text element
 
-![Add page](images/usage/listByDomain/image10.png)
+![Add page](images/usage/listByDomain/image10_2.png)
 
 # Configure asset publishers
 
 * Open asset publisher configuration pop up
 
-![Add page](images/usage/listByDomain/image11.png)
+![Add page](images/usage/listByDomain/image11_2.png)
 
 * Under "Asset Selection" tab select an tag to filter the assets under the "Filter" section, "IoT Catalogue Validation" was chosen as a Asset Type
 
@@ -55,5 +55,5 @@ This page demonstrates how to create a page allowing to show side by side valida
 
 * After publishing tha page two lists with different validations from different domains will be displayed
 
-![Add page](images/usage/listByDomain/image15.png)
-![Add page](images/usage/listByDomain/image16.png)
+![Add page](images/usage/listByDomain/image15_2.png)
+![Add page](images/usage/listByDomain/image16_2.png)
