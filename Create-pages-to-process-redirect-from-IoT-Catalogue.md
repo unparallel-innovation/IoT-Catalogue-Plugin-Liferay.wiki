@@ -60,15 +60,15 @@ Since this plugin is embedding the IoT Catalogue page on a liferay instance and 
 * Then click on the container and set the container width to "Fixed Width"
 
 ![Add page](images/redirectPages/validations/image7.png)
-![Add page](images/redirectPages/validations/image8.png)
+![Add page](images/redirectPages/validations/image8_2.png)
 
 * On the right area search for "IoT Validation Element Renderer" and drag the element to the container created in the previous step
 
-![Add page](images/redirectPages/validations/image9.png)
+![Add page](images/redirectPages/validations/image9_2.png)
 
 * Publish the page by clicking on the top right "Publish" button
 
-![Add page](images/redirectPages/validations/image10.png)
+![Add page](images/redirectPages/validations/image10_2.png)
 
 You can go to the next step
 
