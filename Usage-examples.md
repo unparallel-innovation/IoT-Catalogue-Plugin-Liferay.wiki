@@ -6,6 +6,6 @@
 
 * You can also use liferay built in search, to look for IoT Component validations and components
 
-![Search](images/usage/search/image1.png)
-![Search](images/usage/search/image2.png)
-![Search](images/usage/search/image3.png)
+![Search](images/usage/search/image1_2.png)
+![Search](images/usage/search/image2_2.png)
+![Search](images/usage/search/image3_2.png)
