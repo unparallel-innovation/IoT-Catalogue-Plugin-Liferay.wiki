@@ -107,7 +107,7 @@ Select Blank, enter the name of the page and click on Add
 
 ![Add page](images/listPages/useCases/image14.png)
 
-* The validation page is now published and available
+* The use case page is now published and available
 
 You can go to the next step
 
