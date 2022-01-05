@@ -52,12 +52,12 @@ Select Blank, enter the name of the page and click on Add
 
 * The component page is now published and available
 
-## Create page to list the IoT Catalogue validations
+## Create page to list the IoT Catalogue Use Cases
 
 * Move the mouse over the navigation menu
 * And select + -> Add Page
 
-![Add page](images/listPages/validations/image1.png)
+![Add page](images/listPages/useCases/image1.png)
 
 * Select Blank, enter the name of the page and click on Add
 
