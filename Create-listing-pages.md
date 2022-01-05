@@ -88,24 +88,24 @@ Select Blank, enter the name of the page and click on Add
 
 * Go to Asset Selection -> Filter and select the "usecase" filter on the tag selection box
 
-![Add page](images/listPages/validations/image10.png)
+![Add page](images/listPages/useCases/image10.png)
 
 * Go to Display Settings and enable pagination by going to Pagination Type and selecting "Regular"
 * You can select also a different template by going to the Display Template option
 
-![Add page](images/listPages/validations/image11.png)
+![Add page](images/listPages/useCases/image11.png)
 
 * Below on Metadata section add "Tags" to the "Current" list
 
-![Add page](images/listPages/validations/image12.png)
+![Add page](images/listPages/useCases/image12.png)
 
 * Save the changes by clicking "Save"
 
-![Add page](images/listPages/validations/image13.png)
+![Add page](images/listPages/useCases/image13.png)
 
 * Publish the page by clicking on the top right "Publish" button
 
-![Add page](images/listPages/validations/image14.png)
+![Add page](images/listPages/useCases/image14.png)
 
 * The validation page is now published and available
 
