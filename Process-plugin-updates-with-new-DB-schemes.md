@@ -10,7 +10,7 @@ This shell is provided on liferay web interface and is available to admin users
 ![Open gogo shell](images/upgradeProcess/image2.png)
 ![Open gogo shell](images/upgradeProcess/image3.png)
 
-# Check pending upgrades
+# Execute pending upgrades
 
 
 * Run the following command to check pending updates
@@ -19,3 +19,13 @@ upgrade:checkAll
 ```
 
 ![Open gogo shell](images/upgradeProcess/image5.png)
+
+* If there is any pending updgrade run the following command to proceed with the update
+
+```
+upgrade:execute com.lot_catalogue.service
+```
+
+![Open gogo shell](images/upgradeProcess/image7.png)
+
+* After running the steps the required database version required by the plugin should meet the version of the db running on the instance
