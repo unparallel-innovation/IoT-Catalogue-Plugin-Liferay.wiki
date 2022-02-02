@@ -30,4 +30,4 @@ Installing the plugin on a Liferay instance can be done using the "Install from 
 
 ![Install plugin](images/installPluginFromWeb/image8_3.png)
 
-* You must following those [steps](Process plugin updates with new DB schemes) When upgrading from a version of the plugin with an older database schema.
+* You must following those [steps](Process-plugin-updates-with-new-DB-schemes) When upgrading from a version of the plugin with an older database schema.
