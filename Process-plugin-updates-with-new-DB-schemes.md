@@ -9,3 +9,13 @@ This shell is provided on liferay web interface and is available to admin users
 ![Open gogo shell](images/upgradeProcess/image1.png)
 ![Open gogo shell](images/upgradeProcess/image2.png)
 ![Open gogo shell](images/upgradeProcess/image3.png)
+
+# Check pending upgrades
+
+
+* Run the following command to check pending updates
+```
+upgrade:checkAll
+```
+
+![Open gogo shell](images/upgradeProcess/image5.png)
