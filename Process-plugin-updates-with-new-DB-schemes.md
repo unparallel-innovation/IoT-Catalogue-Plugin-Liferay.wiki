@@ -1,1 +1,1 @@
-xxx
+![Add subscription](images/upgradeProcess/image1.png)
