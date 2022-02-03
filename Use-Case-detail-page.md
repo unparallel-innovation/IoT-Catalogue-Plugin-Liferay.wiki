@@ -16,7 +16,7 @@ Gives a summary of the use case
 
 **Regions available on the use case**
 
-![Use Case Detail](images/detailsPage/validation/image2r.png)
+![Use Case Detail](images/detailsPage/validation/image2r_2.png)
 
 **List of all places of the use case**
 
