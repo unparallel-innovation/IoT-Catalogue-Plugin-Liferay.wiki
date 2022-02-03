@@ -22,6 +22,6 @@
 
 * Open asset publisher configuration by moving the mouse over the asset publisher, selecting the 3 dots menu (top right) and then Configuration
 
-![Map View](images/mapView/image9.png)
+![Map View](images/mapView/image7.png)
 
 * Go to Display Settings -> Source and select "IoT Catalogue Component"
