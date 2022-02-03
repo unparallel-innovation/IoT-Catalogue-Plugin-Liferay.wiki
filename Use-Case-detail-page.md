@@ -10,11 +10,11 @@
 
 Gives a summary of the use case
 
-## Global statitics of the use case
+* Global statitics of the use case
 ![Use Case Detail](images/detailsPage/validation/image2s.png)
-## Regions available on the use case
+* Regions available on the use case
 ![Use Case Detail](images/detailsPage/validation/image2r.png)
-## List of all places of the use case
+* List of all places of the use case
 ![Use Case Detail](images/detailsPage/validation/image2p.png)
 
 # Validation selector
