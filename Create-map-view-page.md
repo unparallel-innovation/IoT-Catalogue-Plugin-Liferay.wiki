@@ -28,5 +28,8 @@
 * Select a high enough "Number of Items to Disolav" to make sure all the assets are shown on the map
 
 ![Map View](images/mapView/image8.png)
+
+* Click publish and the page should be available
+
 ![Map View](images/mapView/image9.png)
 ![Map View](images/mapView/image10.png)
