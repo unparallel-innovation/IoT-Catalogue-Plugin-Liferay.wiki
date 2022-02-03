@@ -28,7 +28,7 @@ Gives a summary of the use case
 
 ![Use Case Detail](images/detailsPage/validation/image3.png)
 
-## Selected validation intro
+## Validation intro
 
 * Shows the status and statistics of the validation
 
