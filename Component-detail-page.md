@@ -8,7 +8,7 @@
 
 # Components
 
-* Child componente of this component
+* Child components of this component
 
 ![Component Detail](images/detailsPage/component/image2.png)
 
