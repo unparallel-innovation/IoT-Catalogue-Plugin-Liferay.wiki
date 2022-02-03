@@ -6,7 +6,7 @@
 
 ![Add page](images/listPages/components/image1.png)
 
-Select Blank, enter the name of the page and click on Add
+* Select Blank, enter the name of the page and click on Add
 
 ![Add page](images/listPages/components/image2.png)
 ![Add page](images/listPages/components/image3.png)
