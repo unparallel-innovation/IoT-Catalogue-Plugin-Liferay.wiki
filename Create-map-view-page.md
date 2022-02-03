@@ -24,4 +24,9 @@
 
 ![Map View](images/mapView/image7.png)
 
-* Go to Display Settings -> Source and select "IoT Catalogue Component"
+* Go to Display Settings and select Map for display template
+* Select a high enough "Number of Items to Disolav" to make sure all the assets are shown on the map
+
+![Map View](images/mapView/image8.png)
+![Map View](images/mapView/image9.png)
+![Map View](images/mapView/image10.png)
