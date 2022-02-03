@@ -1,4 +1,4 @@
-Some plugin updates requires updating the database structure to a newer version, and when you install a plugin with those conditions you are required to do the following steps to run the version specific db update scripts
+Some plugin updates requires updating the database structure to a newer schema version, the following steps explains how to proceed with the update
 
 # Open the gogo shell
 
