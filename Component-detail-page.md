@@ -20,6 +20,6 @@
 
 # Used on
 
-* Where the component is used
+* Shows the use cases, products and ICT problems where the component is used
 
 ![Component Detail](images/detailsPage/component/image4.png)
