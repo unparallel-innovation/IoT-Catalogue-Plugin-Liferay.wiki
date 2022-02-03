@@ -1,1 +1,1 @@
-![](/images/showRelations/image1.png)
+![Asset relations](images/showRelations/image1.png)
