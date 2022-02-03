@@ -24,51 +24,51 @@ Gives a summary of the use case
 
 # Validation selector
 
-* Allows to see detailed information of a validation
+* Allows to select a validation and see detailed information
 
 ![Use Case Detail](images/detailsPage/validation/image3.png)
 
-# Selected validation intro
+## Selected validation intro
 
 * Shows the status and statistics of the validation
 
 ![Use Case Detail](images/detailsPage/validation/image4.png)
 
-# Places
+## Places
 
-* List of the places for the selected validation
+* List of the places of the validation
 
 ![Use Case Detail](images/detailsPage/validation/image5.png)
 
-# Team
+## Team
 
 * Information regarding the contact and entities of the validation
 
 ![Validation Detail](images/detailsPage/validation/image6.png)
 
-# Characterization
+## Characterization
 
-## Problems and tags
+### Problems and tags
 
 ![Validation Detail](images/detailsPage/validation/image7.png)
 
-## Solution
+### Solution
 
 ![Validation Detail](images/detailsPage/validation/image8.png)
 
-# KPI
+## KPI
 
 * Key performance indicators for the validation
 
 ![Validation Detail](images/detailsPage/validation/image9.png)
 
-# Media gallery
+## Media gallery
 
 * Media gallery containing photos and videos for the validation
 
 ![Validation Detail](images/detailsPage/validation/image10.png)
 
-# Documentation
+## Documentation
 
 * Contains guides and web site regarding the validation
 
