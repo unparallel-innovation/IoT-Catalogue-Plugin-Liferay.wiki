@@ -16,4 +16,12 @@
 ![Map View](images/mapView/image4.png)
 ![Map View](images/mapView/image5.png)
 
+* On the right area search for "Asset Publisher" and drag the element to the container created in the previous step
 
+![Map View](images/mapView/image6.png)
+
+* Open asset publisher configuration by moving the mouse over the asset publisher, selecting the 3 dots menu (top right) and then Configuration
+
+![Map View](images/mapView/image9.png)
+
+* Go to Display Settings -> Source and select "IoT Catalogue Component"
