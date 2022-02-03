@@ -28,4 +28,4 @@ upgrade:execute com.lot_catalogue.service
 
 ![Open gogo shell](images/upgradeProcess/image7.png)
 
-* After running the steps the required database version required by the plugin should meet the version of the db running on the instance
+* Now the plugin should be working normally
