@@ -23,9 +23,9 @@ Installing the plugin on a Liferay instance can be done using the "Install from 
 
 * Paste the url copied on the first step and click on install
 
-![Install plugin](images/installPluginFromWeb/image7_3.png)
+![Install plugin](images/installPluginFromWeb/image7_4.png)
 
 * The plugin will take a couple of minutes to install
 * After the installation you can search by "iot-catalogue" to obtain a list of the modules installed for the plugin
 
-![Install plugin](images/installPluginFromWeb/image8_3.png)
+![Install plugin](images/installPluginFromWeb/image8_4.png)
