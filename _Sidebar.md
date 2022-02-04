@@ -2,7 +2,6 @@
   * [[Block Diagram]]
   * [[Data flows between entities]]
 * [[Install plugin from the repository release]]
-* [[Process plugin updates with new DB schemas]]
 * [[IoT Catalogue plugin usage guide]]
   * [[Add subscription]]
   * [[Create listing pages]]
