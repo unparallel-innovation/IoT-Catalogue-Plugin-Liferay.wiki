@@ -52,14 +52,14 @@ Since this plugin is embedding the IoT Catalogue page on a liferay instance and 
 * On the top right select the gear, then toggle "Hidden from navigation menu widget" toggle
 * Go to the bottom of the page, select save then cancel to close the configuration page
 
-![Add page](images/redirectPages/validations/image4.png)
+![Add page](images/redirectPages/validations/image4_2.png)
 ![Add page](images/redirectPages/validations/image5.png)
 ![Add page](images/redirectPages/validations/image6.png)
 
 * On the right area search for "Container" and drag the element to the middle area
 * Then click on the container and set the container width to "Fixed Width"
 
-![Add page](images/redirectPages/validations/image7.png)
+![Add page](images/redirectPages/validations/image7_2.png)
 ![Add page](images/redirectPages/validations/image8_2.png)
 
 * On the right area search for "IoT Validation Element Renderer" and drag the element to the container created in the previous step
