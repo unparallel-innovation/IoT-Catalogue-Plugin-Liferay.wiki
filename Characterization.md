@@ -19,7 +19,7 @@ Regarging a tag obtained from IoT Catalogue each category is characterized by:
 
 The following example shows a validation characterized by the "Categories" tool of liferay
 
-![](/images/characterization/image1.png)
+![](images/characterization/image1.png)
 
 Using the "Domain" line
 
@@ -27,4 +27,4 @@ Using the "Domain" line
 * "Vegetables" is the name of the category, tag name on IoT Catalogue
 * "Agriculture" is the name of the parent categorye, name of the parent tag on IoT Catalogue
 
-![](/images/characterization/image2.png)
+![](images/characterization/image2.png)
