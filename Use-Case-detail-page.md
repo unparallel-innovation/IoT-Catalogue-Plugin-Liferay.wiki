@@ -4,7 +4,7 @@
 * A title and a description is provided allowing the user whats the use case is used for
 * Contains tags with the validadion characterization 
 
-![Use Case Detail](images/detailsPage/validation/image1.png)
+![Use Case Detail](images/detailsPage/validation/image1_2.png)
 
 # Summary
 
