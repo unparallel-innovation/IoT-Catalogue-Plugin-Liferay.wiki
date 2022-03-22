@@ -1,4 +1,4 @@
-On IoT Catalogue components and validations are characterized by tags, each tag is defined a name a type and in some cases a tag could have a parent-child relation with another tags
+On IoT Catalogue components and validations are characterized by tags, each tag is defined by a name a type and in some cases a tag could have a parent-child relation with another tags
 
 This plugin makes this information avaialable by using the following tools available within Liferay
 
