@@ -2,7 +2,9 @@
 
 * Contains the image of the use case (if exists)
 * A title and a description is provided allowing the user whats the use case is used for
-* Contains tags with the validadion characterization 
+* Contains the validadion characterization including:
+  * Tags grouped by the its categories
+  * Tags and its parents
 
 ![Use Case Detail](images/detailsPage/validation/image1_2.png)
 
