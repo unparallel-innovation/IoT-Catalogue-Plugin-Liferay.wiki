@@ -10,7 +10,7 @@ Enables the characterization of assets by associating an array of keywords with 
 
 Categories are similar in concept to tags, but they provide a more detailed characterization to assets, making a better usage of the tag system provided by IoT Catalgue
 
-Regarging a tag obtained from IoT Catalogue each category is characterized by:
+Regarding a tag obtained from IoT Catalogue each category is characterized by:
 - **Name:** Is the name of the tag
 - **Parent category:** Parent tag, this could be a recursive relation
 - **Vocabulary:** Each category is part of a vocabulary and its name is the same as the category type
