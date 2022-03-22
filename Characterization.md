@@ -14,3 +14,17 @@ Regarging a tag obtained from IoT Catalogue each category is characterized by:
 - **Name:** Is the name of the tag
 - **Parent category:** Parent tag, this could be a recursive relation
 - **Vocabulary:** Each category is part of a vocabulary and its name is the same as the category type
+
+## Example
+
+The following example shows a validation characterized by the "Categories" tool of liferay
+
+![](/images/characterization/image1.png)
+
+Using the "Domain" line
+
+* "Domain" corresponds to the vocabulary name, tag type on IoT Catalogue
+* "Vegetables" is the name of the category, tag name on IoT Catalogue
+* "Agriculture" is the name of the parent categorye, name of the parent tag on IoT Catalogue
+
+![](/images/characterization/image2.png)
