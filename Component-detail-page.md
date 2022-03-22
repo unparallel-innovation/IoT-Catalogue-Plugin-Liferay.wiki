@@ -4,7 +4,7 @@
 * A title and a description is provided allowing the user whats the validation is used for
 * Contains tags with the validadion characterization 
 
-![Component Detail](images/detailsPage/component/image1.png)
+![Component Detail](images/detailsPage/component/image1_2.png)
 
 # Components
 
