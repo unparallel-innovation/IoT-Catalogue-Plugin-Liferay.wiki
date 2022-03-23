@@ -3,7 +3,7 @@
   * [[Data flows between entities]]
 * [[Setup]]
   * [[Install plugin from the repository release]]
-  * [[Create pages to process redirect from IoT Catalogue]]
+  * [[Create pages to show asset details]]
     * [Redirect to Component page](Create-pages-to-process-redirect-from-IoT-Catalogue#create-page-to-process-redirect-for-iot-catalogue-component)
     * [Redirect to Validation page](Create-pages-to-process-redirect-from-IoT-Catalogue#create-page-to-process-redirect-for-iot-catalogue-validation)
   * [[Add subscription]]
