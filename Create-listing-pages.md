@@ -110,5 +110,3 @@
 * The use case page is now published and available
 
 You can go to the next step
-
-[[Create pages to process redirect from IoT Catalogue]]
