@@ -4,11 +4,11 @@ Installing the plugin on a Liferay instance can be done using the "Install from 
 
 * Go to the [release](https://github.com/unparallel-innovation/iot-catalogue-plugin-liferay/releases/latest) page on this repository
 
-![Install plugin](images/installPluginFromWeb/image1_4.png)
+![Install plugin](images/installPluginFromWeb/image1_5.png)
 
 * On the assets right click hover "iot-catalogue-plugin-liferay.war" and select "Copy Link" ("Copy Link Address" for chrome)
 
-![Install plugin](images/installPluginFromWeb/image2_4.png)
+![Install plugin](images/installPluginFromWeb/image2_5.png)
 
 # Install plugin on a Liferay Instance
 
@@ -23,9 +23,9 @@ Installing the plugin on a Liferay instance can be done using the "Install from 
 
 * Paste the url copied on the first step and click on install
 
-![Install plugin](images/installPluginFromWeb/image7_4.png)
+![Install plugin](images/installPluginFromWeb/image7_5.png)
 
 * The plugin will take a couple of minutes to install
 * After the installation you can search by "iot-catalogue" to obtain a list of the modules installed for the plugin
 
-![Install plugin](images/installPluginFromWeb/image8_4.png)
+![Install plugin](images/installPluginFromWeb/image8_5.png)
