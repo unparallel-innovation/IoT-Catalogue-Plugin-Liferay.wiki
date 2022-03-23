@@ -1,7 +1,8 @@
+Those pages are required by the plugin and for the following purposes:
+* Show detailed information about an validation or component, including bars from IoT Catalogue
+* Process redirect from on detail page to another
 
-Since this plugin is embedding the IoT Catalogue page on a liferay instance and we want IoT Catalogue page cards to redirect to our liferay page we must create a page to process the redirect from IoT Catalogue.
-
-## Create page to process redirect for IoT Catalogue Component
+## Create the page for IoT Catalogue Component
 
 * Move the mouse over the navigation menu
 * And select + -> Add Page
@@ -36,7 +37,7 @@ Since this plugin is embedding the IoT Catalogue page on a liferay instance and 
 
 ![Add page](images/redirectPages/components/image10_2.png)
 
-## Create page to process redirect for IoT Catalogue Validation
+## Create the page for IoT Catalogue Validation
 
 * Move the mouse over the navigation menu
 * And select + -> Add Page
@@ -48,7 +49,7 @@ Since this plugin is embedding the IoT Catalogue page on a liferay instance and 
 ![Add page](images/redirectPages/validations/image2.png)
 ![Add page](images/redirectPages/validations/image3.png)
 
-* Since this page is just to process the redirect, it can be hidden from the top menu
+* Since this page is used internaly, it can be hidden from the top menu
 * On the top right select the gear, then toggle "Hidden from navigation menu widget" toggle
 * Go to the bottom of the page, select save then cancel to close the configuration page
 
