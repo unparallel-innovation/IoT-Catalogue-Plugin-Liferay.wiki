@@ -23,8 +23,9 @@ The following example shows a validation characterized by the "Categories" tool 
 
 Using the "Domain" line as an example
 
+![](images/characterization/image2.png)
+
 * "Domain" corresponds to the vocabulary name, tag type on IoT Catalogue
 * "Vegetables" is the name of the category, tag name on IoT Catalogue
 * "Agriculture" is the name of the parent category, name of the parent tag on IoT Catalogue
 
-![](images/characterization/image2.png)
