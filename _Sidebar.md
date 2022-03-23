@@ -19,6 +19,6 @@
 * [[Pages Overview]]
   * [[Component detail page]]
   * [[Use Case detail page]]
-  * [[Categories]]
+  * [[Categorization]]
 * [[Manage integration with liferay]]
 * [[Known Issues]]
