@@ -4,8 +4,8 @@
 * [[Setup]]
   * [[Install plugin from the repository release]]
   * [[Create pages to show asset details]]
-    * [Redirect to Component page](Create-pages-to-process-redirect-from-IoT-Catalogue#create-page-to-process-redirect-for-iot-catalogue-component)
-    * [Redirect to Validation page](Create-pages-to-process-redirect-from-IoT-Catalogue#create-page-to-process-redirect-for-iot-catalogue-validation)
+    * [IoT Component](Create-pages-to-show-asset-details#create-the-page-for-iot-catalogue-component)
+    * [IoT Validation](Create-pages-to-show-asset-details#create-the-page-for-iot-catalogue-validation)
   * [[Add subscription]]
 * [[IoT Catalogue plugin usage guide]]
   * [[Create listing pages]]
