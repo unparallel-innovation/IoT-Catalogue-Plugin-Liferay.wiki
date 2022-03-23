@@ -3,4 +3,4 @@ Instructions are given in the following pages on how to install the plugin and r
 
 * [[Install plugin from the repository release]]
 * [[Add subscription]]
-* [[Create pages to process redirect from IoT Catalogue]]
+* [[Create pages to show asset details]]
