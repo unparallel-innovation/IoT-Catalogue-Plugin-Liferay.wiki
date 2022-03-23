@@ -4,7 +4,7 @@ This plugin makes this information avaialable by using the following tools avail
 
 # Tags
 
-Enables the characterization of assets by associating an array of keywords with each asset, with this tool is only possible to associate the tag name with the asset, information regarding the tag type and its parent are discarded
+Enables the characterization of assets by associating an array of keywords with each asset, with this tool is only possible to associate the tag name with the asset, information regarding the tag type and its parent is discarded
 
 # Categories
 
