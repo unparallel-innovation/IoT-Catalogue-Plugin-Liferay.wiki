@@ -29,3 +29,9 @@ Using the "Domain" line as an example
 * "Vegetables" is the name of the category, tag name on IoT Catalogue
 * "Agriculture" is the name of the parent category, name of the parent tag on IoT Catalogue
 
+# Further information
+
+For further information on how liferay works with categories and tags please refer the following link for more information
+
+https://help.liferay.com/hc/pt/articles/360018155191-Organizing-Content-with-Tags-and-Categories
+
