@@ -1,4 +1,4 @@
-Guide on how to a module (jar) able to override language properties of the plugin.
+Guide on how create to a module (jar) able to override language properties of the plugin.
 
 This is useful to change the "IoT Catalogue Component" and the "IoT Catalogue Validation" label.
 
@@ -18,7 +18,7 @@ Select "mvc-portlet" as a template
 ![Add project](images/appLocalization/image5.png)
 ![Add project](images/appLocalization/image6.png)
 
-# Delete files note required 
+# Delete files not required 
 
 Since the only file required will be the file used for tranlation 
 
@@ -37,7 +37,7 @@ model.resource.com.iot_catalogue.model.IoTValidation=Success Story
 
 # Configure the module to override the plugin language properties
 
-Add the following to the bnb.bnb file of your module, where BUNDLE-SYMBOLIC-NAME is the bundle symbolic name of your project.
+Add the following code to the bnb.bnb file of your module, where BUNDLE-SYMBOLIC-NAME is the bundle symbolic name of your project.
 
 ```
 Provide-Capability:\
