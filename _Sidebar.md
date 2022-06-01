@@ -20,5 +20,7 @@
   * [[Component detail page]]
   * [[Use Case detail page]]
   * [[Characterization]]
+* Development
+  * [[Override language properties]]
 * [[Manage integration with liferay]]
 * [[Known Issues]]
