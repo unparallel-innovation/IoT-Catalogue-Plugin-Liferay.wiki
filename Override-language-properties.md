@@ -43,7 +43,7 @@ model.resource.com.iot_catalogue.model.IoTValidation=Success Story
 
 ## Configure the module to override the plugin language properties
 
-Add the following code to the bnb.bnb file of your module, where BUNDLE-SYMBOLIC-NAME is the bundle symbolic name of your project.
+Open the bnb.bnb file on edit mode, by selecting the file and choose the "Source" option, then add the following code to the bnb.bnb file of your module, where BUNDLE-SYMBOLIC-NAME is the bundle symbolic name of your project.
 
 ```
 Provide-Capability:\
@@ -53,7 +53,7 @@ servlet.context.name=iot-catalogue-web
 ```
 
 ![Add project](images/appLocalization/image9.png)
-![Add project](images/appLocalization/image10.png)
+![Add project](images/appLocalization/image10_2.png)
 
 ## Build the project
 
