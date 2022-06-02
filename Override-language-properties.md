@@ -2,7 +2,13 @@ Guide on how create to a module (jar) able to override language properties of th
 
 This is useful to change the "IoT Catalogue Component" and the "IoT Catalogue Validation" label.
 
-# Create a new project
+#Requirements
+
+You must have the version [1.7.1](https://github.com/unparallel-innovation/IoT-Catalogue-Plugin-Liferay/releases/tag/1.7.1) (or more recent) of the plugin intalled on your instance
+
+# Steps
+
+## Create a new project
 
 Create a Project -> Liferay Workspace Project
 
@@ -11,20 +17,20 @@ Create a Project -> Liferay Workspace Project
 ![Add project](images/appLocalization/image3.png)
 ![Add project](images/appLocalization/image4.png)
 
-# Add a new Liferay module
+## Add a new Liferay module
 
 Select "mvc-portlet" as a template
 
 ![Add project](images/appLocalization/image5.png)
 ![Add project](images/appLocalization/image6.png)
 
-# Delete files not required 
+## Delete files not required 
 
 Since the only file required will be the file used for tranlation 
 
 ![Add project](images/appLocalization/image7.png)
 
-# Define language keys
+## Define language keys
 
 Define the following keys to rename how the "IoT Catalogue Component" and "IoT Catalogue Validation" appears
 
@@ -35,7 +41,7 @@ model.resource.com.iot_catalogue.model.IoTValidation=Success Story
 
 ![Add project](images/appLocalization/image8.png)
 
-# Configure the module to override the plugin language properties
+## Configure the module to override the plugin language properties
 
 Add the following code to the bnb.bnb file of your module, where BUNDLE-SYMBOLIC-NAME is the bundle symbolic name of your project.
 
@@ -49,7 +55,7 @@ servlet.context.name=iot-catalogue-web
 ![Add project](images/appLocalization/image9.png)
 ![Add project](images/appLocalization/image10.png)
 
-# Build the project
+## Build the project
 
 Build the project using graddle tasks, the jar will be available on the following location after this operation
 
@@ -59,7 +65,7 @@ Build the project using graddle tasks, the jar will be available on the followin
 
 ![Add project](images/appLocalization/image11.png)
 
-# Install the module
+## Install the module
 
 Install the module on your liferay instance 
 
