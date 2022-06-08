@@ -48,7 +48,7 @@ Open the bnb.bnb file in "Source" mode, by selecting the file and choose the "So
 ```
 Provide-Capability:\
 liferay.resource.bundle;resource.bundle.base.name="content.Language",\
-liferay.resource.bundle;resource.bundle.aggregate:String="(bundle.symbolic.name=<BUNDLE-SYMBOLIC-NAME>),(bundle.symbolic.name=com.iot_catalogue.service)";bundle.symbolic.name=com.iot_catalogue.service;resource.bundle.base.name="content.Language";service.ranking:Long="2";\
+liferay.resource.bundle;resource.bundle.aggregate:String="(bundle.symbolic.name=BUNDLE-SYMBOLIC-NAME),(bundle.symbolic.name=com.iot_catalogue.service)";bundle.symbolic.name=com.iot_catalogue.service;resource.bundle.base.name="content.Language";service.ranking:Long="2";\
 servlet.context.name=iot-catalogue-web
 ```
 
