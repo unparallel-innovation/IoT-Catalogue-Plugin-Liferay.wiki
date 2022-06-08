@@ -26,7 +26,7 @@ Select "mvc-portlet" as a template
 
 ## Delete files not required 
 
-Since the only file required will be the file used for tranlation 
+Since the only file required will be the file used for translation 
 
 ![Add project](images/appLocalization/image7.png)
 
