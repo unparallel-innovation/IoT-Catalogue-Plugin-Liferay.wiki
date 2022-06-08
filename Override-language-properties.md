@@ -2,7 +2,7 @@ Guide on how create to a module (jar) able to override language properties of th
 
 This is useful to change the "IoT Catalogue Component" and the "IoT Catalogue Validation" label.
 
-#Requirements
+# Requirements
 
 You must have the version [1.7.1](https://github.com/unparallel-innovation/IoT-Catalogue-Plugin-Liferay/releases/tag/1.7.1) (or more recent) of the plugin intalled on your instance
 
